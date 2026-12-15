@@ -2,6 +2,9 @@
 *.env
 *.zip
 *settings*.json
-*.mp4
-*.jpg
-*.png
+detect/
+classify/
+demo_data/
+sahi/
+images/
+*.pt
