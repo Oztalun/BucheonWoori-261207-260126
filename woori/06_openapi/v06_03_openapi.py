@@ -1,6 +1,10 @@
 import urllib.request       # 인터넷 주소로 자료 요청 
 import json                 # 글자로 된 자료를 dict 모양으로 변경
 import pandas as pd         # 자료를 엑셀 같은 표로 다루는 도구. // pip install pandas
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # its_cctv 함수로 만들어주세요
     # 매개변수는 cctv_index 하나
@@ -9,7 +13,7 @@ import pandas as pd         # 자료를 엑셀 같은 표로 다루는 도구. /
         
 def its_cctv (cctv_index: int = 77):
     # 1. 키 인증
-    key = "db5c00dc1fce45c49049bff225a0fea6"
+    key = os.getenv("ITS_API_KEY")
 
     # 2. 도로 유형(its = 일반도로, ex = 고속도로)
     road_type = "its"

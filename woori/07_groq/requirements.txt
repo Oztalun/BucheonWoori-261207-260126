@@ -1,4 +1,5 @@
-groq
-python-dotenv
-pyfiglet
-termcolor
+# Python 3.11 기준 / 설치: pip install -r requirements.txt
+groq==1.7.0           # Groq API 호출
+python-dotenv==1.2.4  # .env 의 API 키 읽기
+termcolor==3.4.0      # 글자 색상
+pyfiglet==1.0.4       # 시작 화면 아스키 아트

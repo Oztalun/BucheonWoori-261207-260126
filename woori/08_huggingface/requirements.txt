@@ -1,0 +1,5 @@
+# Python 3.11 기준 / 설치: pip install -r requirements.txt
+huggingface_hub==0.36.2  # Hugging Face API 호출 (v08_01 ~ v08_03)
+openai==3.70.0           # OpenAI 음성 합성 (v08_04)
+python-dotenv==1.2.4     # .env 의 API 키 읽기
+pillow==13.0.0           # 생성된 이미지 저장 (v08_03)

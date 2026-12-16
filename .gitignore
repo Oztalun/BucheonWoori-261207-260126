@@ -8,3 +8,4 @@ demo_data/
 sahi/
 images/
 *.pt
+__pycache__/

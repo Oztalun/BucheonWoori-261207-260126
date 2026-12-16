@@ -1,0 +1,5 @@
+# Python 3.11 기준 / 설치: pip install -r requirements.txt
+transformers==4.57.6          # 감정 분석, 문장 생성, 요약 (5.x에는 요약 파이프라인이 없음)
+sentence-transformers==5.7.0  # 문장 유사도
+deep-translator==1.11.4       # 번역
+torch==2.15.0                 # 모델 실행

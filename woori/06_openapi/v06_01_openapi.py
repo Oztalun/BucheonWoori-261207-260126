@@ -1,4 +1,9 @@
-key = "db5c00dc1fce45c49049bff225a0fea6"
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+key = os.getenv("ITS_API_KEY")
 
 
 # url_cctv = (
